@@ -1,0 +1,4 @@
+exclude WereldVerkenner/config.py
+recursive-exclude data *
+recursive-exclude WereldVerkenner *.json
+recursive-exclude WereldVerkenner *.csv

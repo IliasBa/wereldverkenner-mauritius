@@ -1,0 +1,152 @@
+[
+    {
+        "naam": "1. Hike the Black River Gorges National Park",
+        "locatie": "Chamarel",
+        "prijs": 54
+    },
+    {
+        "naam": "2. Helicopter Ride to Underwater Waterfall",
+        "locatie": "Le Morne Peninsula",
+        "prijs": 64
+    },
+    {
+        "naam": "3. Explore the Seven Coloured Earth of Chamarel",
+        "locatie": "Chamarel",
+        "prijs": 14
+    },
+    {
+        "naam": "4. Explore Le Morne Brabant",
+        "locatie": "Le Morne Peninsula",
+        "prijs": 57
+    },
+    {
+        "naam": "5. Hike to Chamarel Waterfall",
+        "locatie": "Chamarel",
+        "prijs": 14
+    },
+    {
+        "naam": "6. Stay in a Bubble Lodge at Bois Cheri Tea Plantation",
+        "locatie": "Mauritius (overral)",
+        "prijs": 110
+    },
+    {
+        "naam": "7. Scuba Diving",
+        "locatie": "Mauritius (overral)",
+        "prijs": 86
+    },
+    {
+        "naam": "8. Catamaran Cruise",
+        "locatie": "Mauritius (overral)",
+        "prijs": 70
+    },
+    {
+        "naam": "9. Snorkelling",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "10. Dolphin and Whale Watching",
+        "locatie": "Mauritius (overral)",
+        "prijs": 54
+    },
+    {
+        "naam": "11. Parasailing",
+        "locatie": "Mauritius (overral)",
+        "prijs": 59
+    },
+    {
+        "naam": "12. Visit Port Louis",
+        "locatie": "Mauritius (overral)",
+        "prijs": 48
+    },
+    {
+        "naam": "13. Stay at a Beach Resort",
+        "locatie": "Mauritius (overral)",
+        "prijs": 54
+    },
+    {
+        "naam": "14. Savour the Local Food",
+        "locatie": "Mauritius (overral)",
+        "prijs": 43
+    },
+    {
+        "naam": "15. Enjoy Mauritius Nightlife",
+        "locatie": "Mauritius (overral)",
+        "prijs": 52
+    },
+    {
+        "naam": "16. See Giant Turtles at La Vanille Nature Park",
+        "locatie": "Mauritius (overral)",
+        "prijs": 106
+    },
+    {
+        "naam": "17. Adventure Activities at Casela World of Adventures",
+        "locatie": "Mauritius (overral)",
+        "prijs": 35
+    },
+    {
+        "naam": "18. Water Sports at Flic en Flac Beach",
+        "locatie": "Flic En Flac",
+        "prijs": 67
+    },
+    {
+        "naam": "19. Visit the Botanical Garden of\u00a0Pampelmousses",
+        "locatie": "Port Louis",
+        "prijs": 96
+    },
+    {
+        "naam": "20. Visit UNESCO Heritage Site of Aapravasi Ghat",
+        "locatie": "Port Louis",
+        "prijs": 0
+    },
+    {
+        "naam": "21. Head to Le Caudan Waterfront",
+        "locatie": "Port Louis",
+        "prijs": 48
+    },
+    {
+        "naam": "22. Surfing",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "23. See Volcanic Crater of Trou Aux Cerfs",
+        "locatie": "Central Plateau",
+        "prijs": 70
+    },
+    {
+        "naam": "24. Explore Seven Falls of Tamarind Waterfall",
+        "locatie": "Mauritius (overral)",
+        "prijs": 46
+    },
+    {
+        "naam": "25. Explore Chinatown",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "26. Kitesurfing",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "27. Windsurfing",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "28. Solar Sea Walk",
+        "locatie": "Grand Baie",
+        "prijs": 59
+    },
+    {
+        "naam": "29. Visit Temples at Ganga Talao",
+        "locatie": "Mauritius (overral)",
+        "prijs": 0
+    },
+    {
+        "naam": "30. Day Trip to Ile Aux Cerfs",
+        "locatie": "Ile Aux Cerfs",
+        "prijs": 70
+    }
+]

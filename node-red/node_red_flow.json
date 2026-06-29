@@ -1,0 +1,1085 @@
+[
+    {
+        "id": "a092b20a7b2ed7a2",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "0806d3324d18ba64",
+        "type": "tab",
+        "label": "Flow 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "9b38bb6fc75f4ee9",
+        "type": "tab",
+        "label": "Flow 4",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "14e894806a6ec887",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "6f3048fae864f1f2",
+        "type": "ui_tab",
+        "name": "Home",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "224d5cf3fb681f3a",
+        "type": "ui_group",
+        "name": "Mijn reisprofiel",
+        "tab": "6f3048fae864f1f2",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "3c83a90c077291b3",
+        "type": "ui_group",
+        "name": "grafieken",
+        "tab": "6f3048fae864f1f2",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8c9c4410a318f701",
+        "type": "ui_group",
+        "name": " Info Mauritius",
+        "tab": "6f3048fae864f1f2",
+        "order": 3,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "741b6e5d62ba6110",
+        "type": "inject",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 180,
+        "wires": [
+            [
+                "00d60158e29b826e"
+            ]
+        ]
+    },
+    {
+        "id": "00d60158e29b826e",
+        "type": "file in",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "filename": "C:/Users/ilias/OneDrive - Thomas More/SCRIPTING/EXAMEN/Mauritius/seizoenen.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 540,
+        "y": 180,
+        "wires": [
+            [
+                "469a24683a2a6be3"
+            ]
+        ]
+    },
+    {
+        "id": "469a24683a2a6be3",
+        "type": "function",
+        "z": "a092b20a7b2ed7a2",
+        "name": "function 1",
+        "func": "const lines = msg.payload.trim().split(\"\\n\");\nconst labels = [];\nconst values = [];\n\nfor (let i = 1; i < lines.length; i++) {\n    const parts = lines[i].split(\",\");\n    if (parts.length === 2) {\n        labels.push(parts[0].trim());\n        values.push(parseFloat(parts[1].trim()));\n    }\n}\n\nmsg.payload = [{\n    series: [\"Score\"],\n    data: [values],\n    labels: labels\n}];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 240,
+        "wires": [
+            [
+                "0904c7f3d3c01f55"
+            ]
+        ]
+    },
+    {
+        "id": "0904c7f3d3c01f55",
+        "type": "ui_chart",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "group": "3c83a90c077291b3",
+        "order": 9,
+        "width": 0,
+        "height": 0,
+        "label": "Populariteit per seizoen",
+        "chartType": "bar",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 790,
+        "y": 240,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "0c805f33606ae414",
+        "type": "inject",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 320,
+        "wires": [
+            [
+                "23218b5c2aece352"
+            ]
+        ]
+    },
+    {
+        "id": "23218b5c2aece352",
+        "type": "file in",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "filename": "C:/Users/ilias/OneDrive - Thomas More/SCRIPTING/EXAMEN/Mauritius/categorieen.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 550,
+        "y": 320,
+        "wires": [
+            [
+                "31ba17e8059f1f1a"
+            ]
+        ]
+    },
+    {
+        "id": "31ba17e8059f1f1a",
+        "type": "function",
+        "z": "a092b20a7b2ed7a2",
+        "name": "function 3",
+        "func": "const lines = msg.payload.trim().split(\"\\n\");\nconst labels = [];\nconst values = [];\n\nfor (let i = 1; i < lines.length; i++) {\n    const parts = lines[i].split(\",\");\n    if (parts.length === 2) {\n        labels.push(parts[0].trim());\n        values.push(parseFloat(parts[1].trim()));\n    }\n}\n\nmsg.payload = [{\n    series: [\"Score\"],\n    data: [values],\n    labels: labels\n}];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 380,
+        "wires": [
+            [
+                "90de23778cd5d314"
+            ]
+        ]
+    },
+    {
+        "id": "90de23778cd5d314",
+        "type": "ui_chart",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "group": "3c83a90c077291b3",
+        "order": 10,
+        "width": 0,
+        "height": 0,
+        "label": "attracties per categorie ",
+        "chartType": "bar",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 780,
+        "y": 380,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "547171f7d6e39443",
+        "type": "inject",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 100,
+        "y": 460,
+        "wires": [
+            [
+                "3220fa29531b059b"
+            ]
+        ]
+    },
+    {
+        "id": "3220fa29531b059b",
+        "type": "file in",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "filename": "C:/Users/ilias/OneDrive - Thomas More/SCRIPTING/EXAMEN/Mauritius/beoordelingen.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 560,
+        "y": 460,
+        "wires": [
+            [
+                "ee07fd2cfcc2503b"
+            ]
+        ]
+    },
+    {
+        "id": "ee07fd2cfcc2503b",
+        "type": "function",
+        "z": "a092b20a7b2ed7a2",
+        "name": "function 6",
+        "func": "const lines = msg.payload.trim().split(\"\\n\");\nconst labels = [];\nconst values = [];\n\nfor (let i = 1; i < lines.length; i++) {\n    const parts = lines[i].split(\",\");\n    if (parts.length === 2) {\n        labels.push(parts[0].trim());\n        values.push(parseFloat(parts[1].trim()));\n    }\n}\n\nmsg.payload = [{\n    series: [\"Score\"],\n    data: [values],\n    labels: labels\n}];\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 520,
+        "wires": [
+            [
+                "e7dd768856d143e4"
+            ]
+        ]
+    },
+    {
+        "id": "e7dd768856d143e4",
+        "type": "ui_chart",
+        "z": "a092b20a7b2ed7a2",
+        "name": "",
+        "group": "3c83a90c077291b3",
+        "order": 11,
+        "width": 0,
+        "height": 0,
+        "label": "Beoordelingen",
+        "chartType": "bar",
+        "legend": "false",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "",
+        "ymax": "",
+        "removeOlder": 1,
+        "removeOlderPoints": "",
+        "removeOlderUnit": "3600",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#1f77b4",
+            "#aec7e8",
+            "#ff7f0e",
+            "#2ca02c",
+            "#98df8a",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 760,
+        "y": 520,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "50ab515a686d3c76",
+        "type": "inject",
+        "z": "0806d3324d18ba64",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 120,
+        "wires": [
+            [
+                "98675d33011e0af9"
+            ]
+        ]
+    },
+    {
+        "id": "98675d33011e0af9",
+        "type": "file in",
+        "z": "0806d3324d18ba64",
+        "name": "",
+        "filename": "C:/Users/ilias/OneDrive - Thomas More/SCRIPTING/EXAMEN/Mauritius/must_sees.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 590,
+        "y": 120,
+        "wires": [
+            [
+                "6471df2e99addc2d"
+            ]
+        ]
+    },
+    {
+        "id": "6471df2e99addc2d",
+        "type": "function",
+        "z": "0806d3324d18ba64",
+        "name": "function 4",
+        "func": "const lines = msg.payload.trim().split(\"\\n\");\nlet html = \"<ul>\";\n\nfor (let i = 1; i < lines.length; i++) {\n    if (lines[i].trim()) {\n        html += \"<li>\" + lines[i].trim() + \"</li>\";\n    }\n}\nhtml += \"</ul>\";\n\nmsg.payload = html;\n\nnode.warn(msg.payload);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 180,
+        "wires": [
+            [
+                "1da4a1dea7a81ed7"
+            ]
+        ]
+    },
+    {
+        "id": "0eba89c4427dc0a2",
+        "type": "inject",
+        "z": "0806d3324d18ba64",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 140,
+        "y": 240,
+        "wires": [
+            [
+                "0b8a0ca882b1c669"
+            ]
+        ]
+    },
+    {
+        "id": "0b8a0ca882b1c669",
+        "type": "file in",
+        "z": "0806d3324d18ba64",
+        "name": "",
+        "filename": "C:/Users/ilias/OneDrive - Thomas More/SCRIPTING/EXAMEN/Mauritius/WereldVerkenner/top_bestemmingen.csv",
+        "filenameType": "str",
+        "format": "utf8",
+        "chunk": false,
+        "sendError": false,
+        "encoding": "none",
+        "allProps": false,
+        "x": 670,
+        "y": 240,
+        "wires": [
+            [
+                "398f05613b716c31"
+            ]
+        ]
+    },
+    {
+        "id": "398f05613b716c31",
+        "type": "function",
+        "z": "0806d3324d18ba64",
+        "name": "function 5",
+        "func": "const lines = msg.payload.trim().split(\"\\n\");\nlet html = \"<table style='width:100%'>\";\nhtml += \"<tr><th>Locatie</th><th>Score</th><th>Motivatie</th></tr>\";\n\nfor (let i = 1; i < lines.length; i++) {\n    const parts = lines[i].split(\",\");\n    if (parts.length >= 2) {\n        html += \"<tr><td>\" + parts[0] + \"</td><td>\" + parts[1] + \"</td><td>\" + (parts[2] || \"\") + \"</td></tr>\";\n    }\n}\nhtml += \"</table>\";\n\nmsg.payload = html;\n\nnode.warn(msg.payload);\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 540,
+        "y": 300,
+        "wires": [
+            [
+                "772f241b082e5ee0"
+            ]
+        ]
+    },
+    {
+        "id": "772f241b082e5ee0",
+        "type": "ui_template",
+        "z": "0806d3324d18ba64",
+        "group": "8c9c4410a318f701",
+        "name": "",
+        "order": 7,
+        "width": 0,
+        "height": 0,
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 780,
+        "y": 300,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1da4a1dea7a81ed7",
+        "type": "ui_template",
+        "z": "0806d3324d18ba64",
+        "group": "8c9c4410a318f701",
+        "name": "",
+        "order": 6,
+        "width": 0,
+        "height": 0,
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 780,
+        "y": 180,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "a977349c29209661",
+        "type": "ui_dropdown",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "label": "Budget",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "224d5cf3fb681f3a",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "label": "Backpacker",
+                "value": "backpacker",
+                "type": "str"
+            },
+            {
+                "label": "Mid-range",
+                "value": "mid-range",
+                "type": "str"
+            },
+            {
+                "label": "Luxe",
+                "value": "luxe",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "budget",
+        "topicType": "msg",
+        "className": "",
+        "x": 220,
+        "y": 40,
+        "wires": [
+            [
+                "4721e355afc9d64f"
+            ]
+        ]
+    },
+    {
+        "id": "806dcda9aa5d3913",
+        "type": "ui_dropdown",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "label": "reisperiode",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "224d5cf3fb681f3a",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "label": "januari",
+                "value": "januari",
+                "type": "str"
+            },
+            {
+                "label": "februari",
+                "value": "februari",
+                "type": "str"
+            },
+            {
+                "label": "maart",
+                "value": "maart",
+                "type": "str"
+            },
+            {
+                "label": "april",
+                "value": "april",
+                "type": "str"
+            },
+            {
+                "label": "mei",
+                "value": "mei",
+                "type": "str"
+            },
+            {
+                "label": "juni",
+                "value": "juni",
+                "type": "str"
+            },
+            {
+                "label": "juli",
+                "value": "juli",
+                "type": "str"
+            },
+            {
+                "label": "augustus",
+                "value": "augustus",
+                "type": "str"
+            },
+            {
+                "label": "september",
+                "value": "september",
+                "type": "str"
+            },
+            {
+                "label": "oktober",
+                "value": "oktober",
+                "type": "str"
+            },
+            {
+                "label": "november",
+                "value": "november",
+                "type": "str"
+            },
+            {
+                "label": "december",
+                "value": "december",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "reisperiode",
+        "topicType": "msg",
+        "className": "",
+        "x": 230,
+        "y": 180,
+        "wires": [
+            [
+                "4721e355afc9d64f"
+            ]
+        ]
+    },
+    {
+        "id": "86ab5bb8837aa4d2",
+        "type": "ui_dropdown",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "label": "Reisgezelschap",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "224d5cf3fb681f3a",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": false,
+        "options": [
+            {
+                "label": "solo",
+                "value": "solo",
+                "type": "str"
+            },
+            {
+                "label": "koppel",
+                "value": "koppel",
+                "type": "str"
+            },
+            {
+                "label": "gezin met kinderen",
+                "value": "gezin met kinderen",
+                "type": "str"
+            },
+            {
+                "label": "vriendengroep",
+                "value": "vriendengroep",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "reisgezelschap",
+        "topicType": "msg",
+        "className": "",
+        "x": 220,
+        "y": 260,
+        "wires": [
+            [
+                "4721e355afc9d64f"
+            ]
+        ]
+    },
+    {
+        "id": "907ef0c0ec302aa1",
+        "type": "ui_dropdown",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "label": "Interesse",
+        "tooltip": "",
+        "place": "Select option",
+        "group": "224d5cf3fb681f3a",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "multiple": true,
+        "options": [
+            {
+                "label": "Zon & Zee",
+                "value": "Zon & Zee",
+                "type": "str"
+            },
+            {
+                "label": "Avontuur",
+                "value": "Avontuur",
+                "type": "str"
+            },
+            {
+                "label": "Cultuur & Geschiedenis",
+                "value": "Cultuur & Geschiedenis",
+                "type": "str"
+            },
+            {
+                "label": "Natuur & Wildlife",
+                "value": "Natuur & Wildlife",
+                "type": "str"
+            },
+            {
+                "label": "Stedentrip",
+                "value": "Stedentrip",
+                "type": "str"
+            },
+            {
+                "label": "Gastronomie",
+                "value": "Gastronomie",
+                "type": "str"
+            },
+            {
+                "label": "Wellness & Spa",
+                "value": "Wellness & Spa",
+                "type": "str"
+            },
+            {
+                "label": "Backpacker/Budget",
+                "value": "Backpacker/Budget",
+                "type": "str"
+            }
+        ],
+        "payload": "",
+        "topic": "interesse",
+        "topicType": "msg",
+        "className": "",
+        "x": 260,
+        "y": 360,
+        "wires": [
+            [
+                "4721e355afc9d64f"
+            ]
+        ]
+    },
+    {
+        "id": "45165bf0d7adad4c",
+        "type": "ui_button",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "group": "224d5cf3fb681f3a",
+        "order": 5,
+        "width": 0,
+        "height": 0,
+        "passthru": false,
+        "label": "Zoek bestemmingen",
+        "tooltip": "",
+        "color": "",
+        "bgcolor": "",
+        "className": "",
+        "icon": "",
+        "payload": "",
+        "payloadType": "str",
+        "topic": "knop",
+        "topicType": "msg",
+        "x": 180,
+        "y": 120,
+        "wires": [
+            [
+                "4721e355afc9d64f",
+                "212947bd4ee43931"
+            ]
+        ]
+    },
+    {
+        "id": "4721e355afc9d64f",
+        "type": "function",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "function 7",
+        "func": "const payload = msg.payload;\nnode.warn(\"length: \" + payload.length + \" | payload: \" + JSON.stringify(payload));\n\n// array = interesses\nif (Array.isArray(payload)) {\n    flow.set(\"interesses\", payload);\n    return null;\n}\n\n// budget waarden\nif ([\"backpacker\", \"mid-range\", \"luxe\"].includes(payload)) {\n    flow.set(\"budget\", payload);\n    return null;\n}\n\n// reisgezelschap waarden\nif ([\"solo\", \"koppel\", \"gezin met kinderen\", \"vriendengroep\"].includes(payload)) {\n    flow.set(\"reisgezelschap\", payload);\n    return null;\n}\n\n// maanden = reisperiode\nconst maanden = [\"januari\", \"februari\", \"maart\", \"april\", \"mei\", \"juni\", \"juli\", \"augustus\", \"september\", \"oktober\", \"november\", \"december\"];\nif (maanden.includes(payload)) {\n    flow.set(\"reisperiode\", payload);\n    return null;\n}\n\n// button\nif (typeof payload === \"string\" && payload.length === 16) {\n    node.warn(\"interesses: \" + JSON.stringify(flow.get(\"interesses\")));\n    msg.payload = {\n        budget: flow.get(\"budget\") || \"mid-range\",\n        reisperiode: flow.get(\"reisperiode\") || \"juli\",\n        reisgezelschap: flow.get(\"reisgezelschap\") || \"solo\",\n        interesses: flow.get(\"interesses\") || [],\n        reisduur: 7,\n        mobiliteit: \"auto huren\"\n    };\n    return msg;\n}\n\nreturn null;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 220,
+        "wires": [
+            [
+                "b97063571db94b93"
+            ]
+        ]
+    },
+    {
+        "id": "b97063571db94b93",
+        "type": "http request",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "",
+        "method": "POST",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "http://localhost:5000/match",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 670,
+        "y": 220,
+        "wires": [
+            [
+                "58898af4f5bd7d1e",
+                "a51c5fe3bfec3335"
+            ]
+        ]
+    },
+    {
+        "id": "096907912fb95eb4",
+        "type": "ui_template",
+        "z": "9b38bb6fc75f4ee9",
+        "group": "224d5cf3fb681f3a",
+        "name": "",
+        "order": 8,
+        "width": 0,
+        "height": 0,
+        "format": "<div ng-bind-html=\"msg.payload\"></div>",
+        "storeOutMessages": true,
+        "fwdInMessages": true,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 940,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "58898af4f5bd7d1e",
+        "type": "function",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "function 8",
+        "func": "let html = \"<table style='width:100%'>\";\nhtml += \"<tr><th>Locatie</th><th>Score</th><th>Motivatie</th></tr>\";\n\nfor (let r of msg.payload) {\n    html += \"<tr><td>\" + r.locatie + \"</td><td>\" + r.score + \"</td><td>\" + (r.motivatie || \"\") + \"</td></tr>\";\n}\nhtml += \"</table>\";\n\nmsg.payload = html;\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 780,
+        "y": 340,
+        "wires": [
+            [
+                "096907912fb95eb4"
+            ]
+        ]
+    },
+    {
+        "id": "212947bd4ee43931",
+        "type": "debug",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "debug 3",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 440,
+        "y": 80,
+        "wires": []
+    },
+    {
+        "id": "a51c5fe3bfec3335",
+        "type": "debug",
+        "z": "9b38bb6fc75f4ee9",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 880,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "85b29a1912fc2534",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "node-red-dashboard": "3.6.6"
+        }
+    }
+]

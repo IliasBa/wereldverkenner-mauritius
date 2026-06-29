@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f0a9bdbdaaa965d9857e01afe4c2b338 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f0a9bdbdaaa965d9857e01afe4c2b338" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f0a9bdbdaaa965d9857e01afe4c2b338 = L.map(
+                "map_f0a9bdbdaaa965d9857e01afe4c2b338",
+                {
+                    center: [-20.2, 57.5],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_c3684cfa6dd85532d104dc27a85bf117 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_c3684cfa6dd85532d104dc27a85bf117.addTo(map_f0a9bdbdaaa965d9857e01afe4c2b338);
+        
+    
+            var marker_d64c85f9fe6f46b6112556233d17a56a = L.marker(
+                [-20.4253074, 57.3912706],
+                {
+}
+            ).addTo(map_f0a9bdbdaaa965d9857e01afe4c2b338);
+        
+    
+            var icon_b7ac5061610c7eb3a4c94b60ae645e49 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_167cd1a2f38e48743106ebdad6d0ed91 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_3ae812daffb355e6dd3f744ba9f58bc0 = $(`<div id="html_3ae812daffb355e6dd3f744ba9f58bc0" style="width: 100.0%; height: 100.0%;">         <b>1. Hike the Black River Gorges National Park</b><br>         Beoordeling: 4.0/5<br>         Hiking door het Black River Gorges National Park is een avontuurlijk ervaring waar je prachtige natuur, unieke planten en dieren kunt ontdekken, terwijl je de schonerij van de zuidelijke delen van het eiland Mauritius kunt verkennen.<br>         </div>`)[0];
+                popup_167cd1a2f38e48743106ebdad6d0ed91.setContent(html_3ae812daffb355e6dd3f744ba9f58bc0);
+            
+        
+
+        marker_d64c85f9fe6f46b6112556233d17a56a.bindPopup(popup_167cd1a2f38e48743106ebdad6d0ed91)
+        ;
+
+        
+    
+    
+                marker_d64c85f9fe6f46b6112556233d17a56a.setIcon(icon_b7ac5061610c7eb3a4c94b60ae645e49);
+            
+    
+            var marker_cfe863d612b499c03394da36ee3585ec = L.marker(
+                [-20.4253074, 57.3912706],
+                {
+}
+            ).addTo(map_f0a9bdbdaaa965d9857e01afe4c2b338);
+        
+    
+            var icon_afb09d5aaf2ef934864cb80ca05ba769 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5d8a27bf55a7f7b0874870e805eeee3a = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_09e71c4d6f05d23e4005a2dfc657b275 = $(`<div id="html_09e71c4d6f05d23e4005a2dfc657b275" style="width: 100.0%; height: 100.0%;">         <b>3. Explore the Seven Coloured Earth of Chamarel</b><br>         Beoordeling: 4.0/5<br>         Deze activiteit bestaat er uit het verkennen van een unieke aardformatie bij Chamarel, waarbij de natuur zich heeft laten vormen in zeven verschillende kleuren en vormen, waardoor het een geweldige foto- en videomateriaal op maat is voor iedereen die fotografisch geïnteresseerd is.<br>         </div>`)[0];
+                popup_5d8a27bf55a7f7b0874870e805eeee3a.setContent(html_09e71c4d6f05d23e4005a2dfc657b275);
+            
+        
+
+        marker_cfe863d612b499c03394da36ee3585ec.bindPopup(popup_5d8a27bf55a7f7b0874870e805eeee3a)
+        ;
+
+        
+    
+    
+                marker_cfe863d612b499c03394da36ee3585ec.setIcon(icon_afb09d5aaf2ef934864cb80ca05ba769);
+            
+    
+            var marker_8fd7c80cc44d49be3f78f8bb1baa4212 = L.marker(
+                [-20.4253074, 57.3912706],
+                {
+}
+            ).addTo(map_f0a9bdbdaaa965d9857e01afe4c2b338);
+        
+    
+            var icon_d106ac875587c058194f6a267aa06b15 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_ebd97ac97d123af4a990d63d137075b6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d79ff3e2bd034e53a7400521f640be45 = $(`<div id="html_d79ff3e2bd034e53a7400521f640be45" style="width: 100.0%; height: 100.0%;">         <b>5. Hike to Chamarel Waterfall</b><br>         Beoordeling: 4.0/5<br>         De "5. Hike to Chamarel Waterfall" is een uitdaging voor avonturiers waarbij ze zich het hoofd needen te stokken en moeite needen om een 120 meter hoge waterzuil te bereiken, terwijl ze over obstakelen moeten navigeren in de omgeving van Chamarel op Mauritius.<br>         </div>`)[0];
+                popup_ebd97ac97d123af4a990d63d137075b6.setContent(html_d79ff3e2bd034e53a7400521f640be45);
+            
+        
+
+        marker_8fd7c80cc44d49be3f78f8bb1baa4212.bindPopup(popup_ebd97ac97d123af4a990d63d137075b6)
+        ;
+
+        
+    
+    
+                marker_8fd7c80cc44d49be3f78f8bb1baa4212.setIcon(icon_d106ac875587c058194f6a267aa06b15);
+            
+    
+            var heat_map_61419f1429590355fd9ed1073e672218 = L.heatLayer(
+                [[-20.4253074, 57.3912706, 4.0], [-20.4253074, 57.3912706, 4.0], [-20.4253074, 57.3912706, 4.0]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 18,
+  "radius": 25,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_61419f1429590355fd9ed1073e672218.addTo(map_f0a9bdbdaaa965d9857e01afe4c2b338);
+        
+</script>
+</html>
